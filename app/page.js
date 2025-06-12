@@ -1,3 +1,9 @@
+import Image from "next/image";
+
 export default function Home() {
-  return <div>Paracute</div>;
+  return (
+    <div className="mx-auto w-full flex flex-col items-center justify-center h-screen">
+      <Image src="/paracute.jpg" alt="Paracute" width={320} height={320} />
+    </div>
+  );
 }
